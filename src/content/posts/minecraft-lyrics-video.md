@@ -2,7 +2,7 @@
 author: Gajanan
 pubDatetime: 2026-11-27T20:00:00+05:30
 title: Minecraft Lyrics Video
-slug: Minecraft Lyrics Video
+slug: minecraft-lyrics-video
 featured: false
 draft: false
 tags:
