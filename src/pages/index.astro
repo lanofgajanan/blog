@@ -10,6 +10,7 @@ import Socials from "@/components/Socials.astro";
 import Card from "@/components/Card.astro";
 import LinkButton from "@/components/LinkButton.astro";
 import { getSortedPosts } from "@/utils/getSortedPosts";
+import { isPoetry } from "@/utils/isPoetry";
 import { useTranslations } from "@/i18n";
 import config from "@/config";
 
@@ -19,7 +20,7 @@ const locale = Astro.currentLocale ?? config.site.lang;
 const t = useTranslations(locale);
 
 const posts = await getCollection("posts");
-const sortedPosts = getSortedPosts(posts);
+const sortedPosts = getSortedPosts(posts.filter(post => !isPoetry(post)));
 const featuredPosts = sortedPosts.filter(({ data }) => data.featured);
 const recentPosts = sortedPosts.filter(({ data }) => !data.featured);
 const homePath = getRelativeLocaleUrl(locale, "");
@@ -53,12 +54,18 @@ const homePath = getRelativeLocaleUrl(locale, "");
       </a>
 
       <p>
-        This is my lab notebook. I'm a student who builds games, servers and
-        small hardware projects, and I write down what I build, what breaks, and
-        how I fix it. Right now that mostly means ESP32 experiments.
+        This is my notebook. I'm a student who builds games, servers and small
+        hardware projects, and I write about what I make, what breaks, and how I
+        fix it. I also write poems and notes on literature.
       </p>
       <p class="mt-2">
-        Read the posts below, or{" "}
+        Read the latest posts below, browse the{" "}
+        <LinkButton
+          class="hover:text-accent underline decoration-dashed underline-offset-4"
+          href={getRelativeLocaleUrl(locale, "poetry")}
+        >
+          poetry
+        </LinkButton>, or{" "}
         <LinkButton
           class="hover:text-accent underline decoration-dashed underline-offset-4"
           href={getRelativeLocaleUrl(locale, "about")}

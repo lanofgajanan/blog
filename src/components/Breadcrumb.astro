@@ -26,6 +26,7 @@ const decodeSegment = (value: string) => {
 
 const navLabels: Record<string, string> = {
   posts: t.nav.posts,
+  poetry: t.nav.poetry,
   tags: t.nav.tags,
   about: t.nav.about,
   archives: t.nav.archives,
@@ -39,6 +40,15 @@ if (breadcrumbList[0] === "posts") {
     0,
     2,
     `${t.nav.posts} (${t.pagination.page.toLowerCase()} ${breadcrumbList[1] || 1})`
+  );
+}
+
+// same for Poetry: Home > Poetry > [page]
+if (breadcrumbList[0] === "poetry" && breadcrumbList[1]) {
+  breadcrumbList.splice(
+    0,
+    2,
+    `${t.nav.poetry} (${t.pagination.page.toLowerCase()} ${breadcrumbList[1]})`
   );
 }
 

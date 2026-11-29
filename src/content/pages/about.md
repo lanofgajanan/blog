@@ -14,7 +14,7 @@ Hey, I'm Gajanan. I'm a CS/AI student at Scaler School of Technology (class of 2
 
 ## What this blog is
 
-My lab notebook. I'm writing down what I build, what breaks, and how I fix it, mostly ESP32 experiments for now, with other projects mixed in. The posts are me learning in public, so expect mistakes and corrections.
+My notebook. I write down what I build, what breaks, and how I fix it, mostly ESP32 experiments for now, plus other projects. There's also a [poetry section](/poetry/) for poems and writing about literature. The posts are me learning in public, so expect mistakes and corrections.
 
 ## Get in touch
 

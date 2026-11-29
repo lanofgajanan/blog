@@ -4,7 +4,7 @@ export default defineAstroPaperConfig({
   site: {
     url: "https://blog.lanofgajanan.pp.ua/",
     title: "Gajanan's Lab Notes",
-    description: "ESP32 experiments, builds, and whatever I'm learning.",
+    description: "Things I build, things I'm learning, and the occasional poem.",
     author: "Gajanan",
     profile: "https://github.com/lanofgajanan",
     ogImage: "default-og.jpg",

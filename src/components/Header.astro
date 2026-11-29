@@ -32,6 +32,10 @@ const isActive = (path: string) => {
   const pathArray = path.split("/").filter(p => p.trim());
   return currentPath === path || currentPathArray[0] === pathArray[0];
 };
+
+// Poems live under /posts/poetry/, so keep "Posts" and "Poetry" highlighted separately.
+const inPoetry =
+  currentPath.startsWith("/poetry") || currentPath.startsWith("/posts/poetry");
 ---
 
 <a
@@ -77,9 +81,17 @@ const isActive = (path: string) => {
         <li class="col-span-2">
           <a
             href={getRelativeLocaleUrl(locale, "posts")}
-            class:list={{ "active-nav": isActive("/posts") }}
+            class:list={{ "active-nav": isActive("/posts") && !inPoetry }}
           >
             {t.nav.posts}
+          </a>
+        </li>
+        <li class="col-span-2">
+          <a
+            href={getRelativeLocaleUrl(locale, "poetry")}
+            class:list={{ "active-nav": inPoetry }}
+          >
+            {t.nav.poetry}
           </a>
         </li>
         <li class="col-span-2">

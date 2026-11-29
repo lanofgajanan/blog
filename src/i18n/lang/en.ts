@@ -4,6 +4,7 @@ export default {
   nav: {
     home: "Home",
     posts: "Posts",
+    poetry: "Poetry",
     tags: "Tags",
     about: "About",
     archives: "Archives",
@@ -47,6 +48,9 @@ export default {
 
     postsTitle: "Posts",
     postsDesc: "All the articles I've posted.",
+
+    poetryTitle: "Poetry",
+    poetryDesc: "Poems and writing about literature.",
 
     archivesTitle: "Archives",
     archivesDesc: "All the articles I've archived.",
