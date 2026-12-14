@@ -2,7 +2,7 @@ import { defineAstroPaperConfig } from "./src/types/config";
 
 export default defineAstroPaperConfig({
   site: {
-    url: "https://blog.lanofgajanan.pp.ua/",
+    url: "https://blog.gajanan.dev/",
     title: "Gajanan's Lab Notes",
     description: "Things I build, things I'm learning, and the occasional poem.",
     author: "Gajanan",

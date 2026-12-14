@@ -1,6 +1,6 @@
 # Gajanan's Lab Notes
 
-My blog about ESP32 experiments and other things I build. Live at https://blog.lanofgajanan.pp.ua
+My blog about ESP32 experiments and other things I build. Live at https://blog.gajanan.dev
 
 Built with [AstroPaper](https://github.com/satnaing/astro-paper) (Astro + Tailwind), hosted on Cloudflare, comments via [Giscus](https://giscus.app).
 
