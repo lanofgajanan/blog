@@ -3,7 +3,7 @@ author: Gajanan
 pubDatetime: 2026-11-25T23:30:00+05:30
 title: Why I'm starting this blog
 slug: why-im-starting-this-blog
-featured: true
+featured: false
 draft: false
 tags: 
     - meta
